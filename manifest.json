@@ -1,0 +1,10 @@
+{
+  "name":"SafeSegurity V3",
+  "short_name":"SafeSegurity",
+  "start_url":"./index.html",
+  "display":"standalone",
+  "background_color":"#080d1a",
+  "theme_color":"#0b1020",
+  "description":"Prototipo educativo de aplicación de seguridad personal.",
+  "icons":[]
+}

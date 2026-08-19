@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b1020">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+<title>SafeSegurity V3</title>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div>
+      <span class="badge">V3</span>
+      <h1>SafeSegurity</h1>
+      <p>Tu seguridad, siempre contigo.</p>
+    </div>
+    <button id="themeBtn" class="icon">☾</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="shield">🛡️</div>
+      <div>
+        <h2>Centro de seguridad</h2>
+        <p id="status">Sistema listo</p>
+      </div>
+    </section>
+
+    <button id="sosBtn" class="sos">🚨 SOS<br><small>MANTÉN PRESIONADO</small></button>
+
+    <section class="grid">
+      <button class="card" id="locationBtn"><span>📍</span><b>Mi ubicación</b><small>Obtener ubicación</small></button>
+      <button class="card" id="contactsBtn"><span>👥</span><b>Contactos</b><small>Gestionar ayuda</small></button>
+      <button class="card" id="callBtn"><span>📞</span><b>Llamada rápida</b><small>Emergencias</small></button>
+      <button class="card" id="alarmBtn"><span>🔊</span><b>Alarma</b><small>Activar sonido</small></button>
+    </section>
+
+    <section class="panel">
+      <h3>📍 Ubicación</h3>
+      <p id="locationText">Aún no se ha obtenido tu ubicación.</p>
+      <a id="mapLink" target="_blank" hidden>Ver en el mapa</a>
+    </section>
+
+    <section class="panel">
+      <h3>👥 Contacto de emergencia</h3>
+      <input id="contactName" placeholder="Nombre">
+      <input id="contactPhone" placeholder="Número de teléfono" type="tel">
+      <button id="saveContact" class="primary">Guardar contacto</button>
+      <p id="contactSaved"></p>
+    </section>
+  </main>
+
+  <footer>SafeSegurity V3 • Prototipo educativo</footer>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
